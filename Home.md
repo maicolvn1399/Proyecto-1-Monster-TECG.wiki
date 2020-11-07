@@ -1,8 +1,4 @@
-<a href="url"><img src="https://repositoriotec.tec.ac.cr/themes/Mirage2//images/MarcaTECRGB.png" align="left" height="200" width="800" ></a>
-
-
-
-
+<a href="url"><img src="https://repositoriotec.tec.ac.cr/themes/Mirage2//images/MarcaTECRGB.png" height="180" width="800" ></a>
 
 ## Área de Ingeniería en Computadores
 
