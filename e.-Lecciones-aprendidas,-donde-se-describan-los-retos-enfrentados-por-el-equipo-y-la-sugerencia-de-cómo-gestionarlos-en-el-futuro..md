@@ -1,1 +1,2 @@
-.
+###Lecciones aprendidas
+Al desarrollar este proyecto, se hace una introducción al uso de nuevos recursos como las bibliotecas externas de Java, como es el caso de la biblioteca Jackson,  y el almacenamiento y lectura de datos por medio de archivos json. Al hacer uso de estructuras de datos lineales se permite entender mucho mejor como funciona el manejo de datos en un lenguaje de alto nivel como lo es Java 
